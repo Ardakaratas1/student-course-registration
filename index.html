@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+  <header>
+    <h1>Student Course Registration</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <form action="received.html" method="get">
+
+      <!-- 1. GRUP: STUDENT DETAILS -->
+      <fieldset>
+        <legend>Student details</legend>
+        <div class="two-col">
+          <div class="field">
+            <label for="fullName">Full name (required)</label>
+            <input type="text" id="fullName" name="fullName"
+                   autocomplete="name" minlength="3" required>
+          </div>
+
+          <div class="field">
+            <label for="studentId">Student number (required)</label>
+            <input type="text" id="studentId" name="studentId"
+                   inputmode="numeric" pattern="[0-9]{9}"
+                   aria-describedby="studentHelp" required>
+            <small id="studentHelp" class="help">Enter exactly 9 digits.</small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address (required)</label>
+          <input type="email" id="email" name="email"
+                 autocomplete="email" required>
+        </div>
+      </fieldset>
+
+      <!-- 2. GRUP: COURSE SELECTION -->
+      <fieldset>
+        <legend>Course selection</legend>
+        <div class="two-col">
+          <div class="field">
+            <label for="department">Department (required)</label>
+            <select id="department" name="department" required>
+              <option value="" selected disabled>Choose a department</option>
+              <option value="software">Software Engineering</option>
+              <option value="computer">Computer Engineering</option>
+              <option value="mis">Management Information Systems</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="course">Course (required)</label>
+            <select id="course" name="course" required>
+              <option value="" selected disabled>Choose a course</option>
+              <option value="web">Web Programming</option>
+              <option value="database">Database Systems</option>
+              <option value="mobile">Mobile Systems</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+<fieldset>
+  <legend>Study mode (required)</legend>
+  <label class="choice">
+    <input type="radio" name="studyMode" value="campus" required>
+    On campus
+  </label>
+  <label class="choice">
+    <input type="radio" name="studyMode" value="online" required>
+    Online
+  </label>
+</fieldset>
+
+<fieldset>
+  <legend>Interests (optional)</legend>
+  <label class="choice">
+    <input type="checkbox" name="interest" value="design">
+    Web design
+  </label>
+  <label class="choice">
+    <input type="checkbox" name="interest" value="coding">
+    Programming
+  </label>
+</fieldset>
+
+<div class="field">
+  <label for="comments">Comments (optional)</label>
+  <textarea id="comments" name="comments" rows="3"
+            maxlength="200" aria-describedby="commentsHelp"></textarea>
+  <small id="commentsHelp" class="help">Maximum 200 characters.</small>
+</div>
+
+<label class="choice">
+  <input type="checkbox" name="confirm" value="yes" required>
+  I understand that this is a classroom exercise (required).
+</label>
+
+<div class="actions">
+  <button type="submit">Check and continue</button>
+  <button type="reset">Reset form</button>
+</div>
+
+</form>
+  </main>
+</body>
+</html>

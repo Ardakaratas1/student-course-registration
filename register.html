@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Course Registration</title>
+</head>
+<body>
+
+  <header><h1>Student Course Registration</h1></header>
+  <main>
+    <form action="received.html" method="get">
+      <fieldset>
+        <legend>Course Selection</legend>
+        <div class="field">
+          <label for="semester">Semester (required)</label>
+          <select id="semester" name="semester" required>
+            <option value="" selected disabled>Choose a semester</option>
+            <option value="fall">Fall</option>
+            <option value="spring">Spring</option>
+            <option value="summer">Summer</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="phone">Telephone (optional)</label>
+        <input type="tel" id="phone" name="phone" aria-describedby="phoneHelp">
+        <small id="phoneHelp" class="help">Format: 0555 123 4567</small>
+      </div>
+
+      <button type="submit">Check and continue</button>
+    </form>
+  </main>
+</body>
+</html>

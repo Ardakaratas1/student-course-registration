@@ -1,0 +1,66 @@
+/* Step 16: Temel kutu modeli ve sayfa düzeni */
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif;
+  color: #000306; background: #f1f5f9;
+  line-height: 1.5;
+}
+header, main, footer {
+  max-width: 920px; margin: 0 auto; padding: 20px;
+}
+
+/* Step 17: Fieldset, legend ve label boşlukları */
+form { background: rgb(250, 248, 248); padding: 24px; }
+fieldset {
+  border: 3px solid #202428;
+  padding: 18px; margin: 0 0 20px;
+}
+legend { font-weight: bold; padding: 0 8px; }
+.field { margin-bottom: 16px; }
+label {
+  display: block; margin-bottom: 6px;
+  font-weight: bold;
+}
+.help { display: block; font-size: 14px; }
+
+/* Step 18: Sadece metin ve seçim kutularını tam genişlik yap */
+input[type="text"], input[type="email"],input[type="tel"],
+select, textarea {
+  display: block; width: 100%; padding: 10px;
+  border: 3px solid #8093a8;
+  border-radius: 4px;
+  font: inherit; color: inherit;
+  background: white;
+}
+
+/* Step 19: Radio ve checkbox etiketlerini yan yana hizala */
+.choice {
+  display: flex; align-items: flex-start;
+  gap: 10px; font-weight: normal;
+  margin-bottom: 10px;
+}
+button { padding: 11px 18px; font: inherit; }
+button[type="submit"] {
+  background: #164e9b; color: white;
+}
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Step 20: Geniş ekranda 2 sütun, dar ekranda (<=600px) 1 sütun */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+@media (max-width: 600px) {
+  .two-col { grid-template-columns: 1fr; }
+  form { padding: 16px; }
+}
+
+/* Step 21: Klavye odağı ve hatalı giriş çerçevesi */
+:focus-visible {
+  outline: 3px solid #b45309;
+  outline-offset: 3px;
+}
+input:user-invalid, select:user-invalid {
+  border: 2px solid #b91c1c;
+}
